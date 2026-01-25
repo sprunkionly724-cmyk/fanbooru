@@ -32,7 +32,7 @@ function add_rating(ImageRating $rating): void
 
 add_rating(new ImageRating("?", "Not Ratted", "not ratted", 99999));
 add_rating(new ImageRating("g", "General", "general", 0));
-add_rating(new ImageRating("s", "Sensitive", "sensitive", 0));
+add_rating(new ImageRating("s", "Sensitive", "sensitive", 250));
 add_rating(new ImageRating("q", "Questionable", "questionable", 500));
 add_rating(new ImageRating("e", "Explicit", "explicit", 1000));
 // @phpstan-ignore-next-line
